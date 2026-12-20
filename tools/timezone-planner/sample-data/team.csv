@@ -1,0 +1,8 @@
+name,role,timezone,start,end
+PM,Delivery PM,Asia/Kolkata,10:00,19:00
+Dev A,Developer,Asia/Kolkata,10:00,19:00
+QA A,QA Lead,Asia/Kolkata,11:00,20:00
+Client,Sponsor,America/Toronto,09:00,17:00
+Eng Lead,Eng Manager,America/Los_Angeles,08:00,16:00
+Ops,Product Owner,Asia/Dubai,09:00,18:00
+Data,AI Engineer,Asia/Singapore,09:00,18:00

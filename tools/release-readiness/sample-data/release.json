@@ -1,0 +1,18 @@
+{
+  "name": "Release 4.2 - AI ticket summarization (illustrative data)",
+  "target_date": "2027-01-20",
+  "includes_ai_feature": true,
+  "metrics": {
+    "test_pass_rate_pct": 99.1,
+    "open_critical_defects": 0,
+    "open_high_defects": 5,
+    "automation_coverage_pct": 74,
+    "security_scan_high_findings": 0,
+    "perf_p95_ms": 910,
+    "rollback_plan_tested": true,
+    "stakeholder_signoff": true,
+    "ai_eval_pass_rate_pct": 92,
+    "ai_human_review_in_place": true
+  }
+}
+

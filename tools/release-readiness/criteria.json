@@ -1,0 +1,74 @@
+{
+  "go_threshold": 85,
+  "rules": {
+    "test_pass_rate_pct": {
+      "label": "Regression test pass rate %",
+      "op": ">=",
+      "target": 98,
+      "weight": 20,
+      "blocker": true
+    },
+    "open_critical_defects": {
+      "label": "Open critical defects",
+      "op": "<=",
+      "target": 0,
+      "weight": 20,
+      "blocker": true
+    },
+    "open_high_defects": {
+      "label": "Open high-severity defects",
+      "op": "<=",
+      "target": 3,
+      "weight": 10
+    },
+    "automation_coverage_pct": {
+      "label": "Regression automation coverage %",
+      "op": ">=",
+      "target": 70,
+      "weight": 10
+    },
+    "security_scan_high_findings": {
+      "label": "High/critical security findings",
+      "op": "<=",
+      "target": 0,
+      "weight": 10,
+      "blocker": true
+    },
+    "perf_p95_ms": {
+      "label": "API p95 latency (ms)",
+      "op": "<=",
+      "target": 800,
+      "weight": 5
+    },
+    "rollback_plan_tested": {
+      "label": "Rollback plan tested",
+      "op": "==",
+      "target": true,
+      "weight": 10,
+      "blocker": true
+    },
+    "stakeholder_signoff": {
+      "label": "Business sign-off received",
+      "op": "==",
+      "target": true,
+      "weight": 5,
+      "blocker": true
+    },
+    "ai_eval_pass_rate_pct": {
+      "label": "AI eval suite pass rate %",
+      "op": ">=",
+      "target": 90,
+      "weight": 10,
+      "ai_only": true,
+      "blocker": true
+    },
+    "ai_human_review_in_place": {
+      "label": "Human review / fallback for AI output",
+      "op": "==",
+      "target": true,
+      "weight": 5,
+      "ai_only": true,
+      "blocker": true
+    }
+  }
+}

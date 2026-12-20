@@ -1,0 +1,8 @@
+CR id,Requirement,Type,Description,Effort signals,Estimate (days),Impact on date,Requested by,Decision,Decided by
+CR-001,REQ-008,Added,Support all 6 languages used by the support team.,"all, languages",,,,Pending,
+CR-002,REQ-009,Added,Integrate summaries into the CRM customer timeline.,integrate,,,,Pending,
+CR-003,REQ-010,Added,Managers can export all summaries to Excel.,"all, export",,,,Pending,
+CR-004,REQ-001,Changed,Summarize each closed support ticket in under 100 words. -> Summarize each closed and open support ticket in under 100 words.,,,,,Pending,
+CR-005,REQ-003,Changed,Summaries are generated within 10 seconds of ticket closure. -> Summaries are generated in real-time as the ticket is updated.,real-time,,,,Pending,
+CR-006,REQ-006,Removed,English tickets only.,,,,,Pending,
+CR-007,REQ-007,Removed,Weekly report of summary ratings for the support manager.,,,,,Pending,

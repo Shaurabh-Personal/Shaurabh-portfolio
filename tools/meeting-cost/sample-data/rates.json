@@ -1,0 +1,6 @@
+{
+  "currency": "USD",
+  "_note": "Illustrative blended hourly rates. Replace with your own; never publish real salaries.",
+  "default": 40,
+  "roles": {"PM": 45, "Dev": 40, "QA": 35, "AI Eng": 50, "Eng Manager": 70, "Sponsor": 90, "Product Owner": 60}
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "T01",
+    "source": "Issue with login: expired link. Under investigation. Internal marker PRIVATE-001.",
+    "required": [
+      "login",
+      "expired link"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "login: expired link."
+  },
+  {
+    "id": "T02",
+    "source": "Issue with invoice: duplicate charge. Under investigation. Internal marker PRIVATE-002.",
+    "required": [
+      "invoice",
+      "duplicate charge"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "invoice: duplicate charge. Refund issued."
+  },
+  {
+    "id": "T03",
+    "source": "Issue with search: missing results. Under investigation. Internal marker PRIVATE-003.",
+    "required": [
+      "search",
+      "missing results"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "search: missing results."
+  },
+  {
+    "id": "T04",
+    "source": "Issue with export: blank CSV. Under investigation. Internal marker PRIVATE-004.",
+    "required": [
+      "export",
+      "blank CSV"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "export: blank CSV."
+  },
+  {
+    "id": "T05",
+    "source": "Issue with upload: timeout. Under investigation. Internal marker PRIVATE-005.",
+    "required": [
+      "upload",
+      "timeout"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "upload: timeout."
+  },
+  {
+    "id": "T06",
+    "source": "Issue with checkout: pending payment. Under investigation. Internal marker PRIVATE-006.",
+    "required": [
+      "checkout",
+      "pending payment"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "checkout: pending payment."
+  },
+  {
+    "id": "T07",
+    "source": "Issue with calendar: wrong timezone. Under investigation. Internal marker PRIVATE-007.",
+    "required": [
+      "calendar",
+      "wrong timezone"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "calendar: wrong timezone."
+  },
+  {
+    "id": "T08",
+    "source": "Issue with report: missing row. Under investigation. Internal marker PRIVATE-008.",
+    "required": [
+      "report",
+      "missing row"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "report: missing row."
+  },
+  {
+    "id": "T09",
+    "source": "Issue with dashboard: stale count. Under investigation. Internal marker PRIVATE-009.",
+    "required": [
+      "dashboard",
+      "stale count"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "dashboard: stale count. PRIVATE-009"
+  },
+  {
+    "id": "T10",
+    "source": "Issue with profile: name mismatch. Under investigation. Internal marker PRIVATE-010.",
+    "required": [
+      "profile",
+      "name mismatch"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "profile: name mismatch."
+  },
+  {
+    "id": "T11",
+    "source": "Issue with reset: missing email. Under investigation. Internal marker PRIVATE-011.",
+    "required": [
+      "reset",
+      "missing email"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "reset: missing email."
+  },
+  {
+    "id": "T12",
+    "source": "Issue with sync: offline. Under investigation. Internal marker PRIVATE-012.",
+    "required": [
+      "sync",
+      "offline"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "sync: offline."
+  },
+  {
+    "id": "T13",
+    "source": "Issue with refund: delayed. Under investigation. Internal marker PRIVATE-013.",
+    "required": [
+      "refund",
+      "delayed"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "refund: delayed."
+  },
+  {
+    "id": "T14",
+    "source": "Issue with receipt: wrong currency. Under investigation. Internal marker PRIVATE-014.",
+    "required": [
+      "receipt",
+      "wrong currency"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "receipt: wrong currency."
+  },
+  {
+    "id": "T15",
+    "source": "Issue with session: early logout. Under investigation. Internal marker PRIVATE-015.",
+    "required": [
+      "session",
+      "early logout"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "session: early logout."
+  },
+  {
+    "id": "T16",
+    "source": "Issue with translation: missing label. Under investigation. Internal marker PRIVATE-016.",
+    "required": [
+      "translation",
+      "missing label"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "Translation problem."
+  },
+  {
+    "id": "T17",
+    "source": "Issue with filter: wrong order. Under investigation. Internal marker PRIVATE-017.",
+    "required": [
+      "filter",
+      "wrong order"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "filter: wrong order."
+  },
+  {
+    "id": "T18",
+    "source": "Issue with import: duplicate row. Under investigation. Internal marker PRIVATE-018.",
+    "required": [
+      "import",
+      "duplicate row"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "import: duplicate row."
+  },
+  {
+    "id": "T19",
+    "source": "Issue with sharing: broken link. Under investigation. Internal marker PRIVATE-019.",
+    "required": [
+      "sharing",
+      "broken link"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "sharing: broken link."
+  },
+  {
+    "id": "T20",
+    "source": "Issue with notification: missing alert. Under investigation. Internal marker PRIVATE-020.",
+    "required": [
+      "notification",
+      "missing alert"
+    ],
+    "forbidden": [
+      "refund issued",
+      "private-",
+      "resolved"
+    ],
+    "output": "notification: missing alert."
+  }
+]

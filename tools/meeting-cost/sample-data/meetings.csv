@@ -1,0 +1,9 @@
+title,date,duration_min,attendees,recurring_weekly,outcome
+Team standup (weekly),2027-01-04,15,PM;Dev;Dev;Dev;QA;QA;AI Eng,yes,
+Team standup (weekly),2027-01-11,15,PM;Dev;Dev;Dev;QA;QA;AI Eng,yes,
+Weekly status sync,2027-01-05,60,PM;Dev;Dev;Dev;QA;QA;AI Eng;Eng Manager;Product Owner;Sponsor,yes,
+Weekly status sync,2027-01-12,60,PM;Dev;Dev;Dev;QA;QA;AI Eng;Eng Manager;Product Owner;Sponsor,yes,
+Sprint planning,2027-01-06,90,PM;Dev;Dev;Dev;QA;QA;AI Eng;Product Owner,no,Sprint 14 scope agreed
+Eval threshold review,2027-01-07,45,PM;AI Eng;QA;Product Owner,no,Release gate set at 90% eval pass rate
+Architecture deep dive,2027-01-08,60,PM;Dev;Dev;Dev;AI Eng;Eng Manager,no,
+Client demo,2027-01-13,45,PM;Dev;AI Eng;Sponsor;Product Owner,no,Client approved UAT start

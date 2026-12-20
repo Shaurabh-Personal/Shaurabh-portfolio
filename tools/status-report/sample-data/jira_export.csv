@@ -1,0 +1,12 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Epic,Flagged
+DEMO-101,Ingest support tickets into vector store,Done,High,Dev A,2027-01-08,AI ticket summarization,
+DEMO-102,Build summarization prompt and eval set,Done,High,AI Eng A,2027-01-10,AI ticket summarization,
+DEMO-103,Eval suite in CI (pass rate gate),In Progress,High,QA A,2027-01-14,AI ticket summarization,
+DEMO-104,Human review UI for low-confidence summaries,Blocked,High,Dev B,2027-01-17,AI ticket summarization,Impediment
+DEMO-105,PII redaction before model call,In Progress,Highest,Dev A,2027-01-13,AI ticket summarization,
+DEMO-201,Migrate auth to SSO,Done,Medium,Dev C,2027-01-06,Platform upgrade,
+DEMO-202,Upgrade API gateway,In Progress,Medium,Dev C,2027-01-22,Platform upgrade,
+DEMO-203,Load test new gateway,To Do,Medium,QA B,2027-01-24,Platform upgrade,
+DEMO-301,Automate checkout regression suite,Done,Medium,QA A,2027-01-09,Quality automation,
+DEMO-302,Flaky test triage,In Progress,Low,QA B,2027-01-12,Quality automation,
+DEMO-303,Add contract tests for payments API,To Do,Medium,QA B,2027-01-29,Quality automation,
