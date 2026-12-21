@@ -108,7 +108,7 @@ I run the full path from idea to production for teams that build AI features and
 
 **Sonata Software Ltd. · Automation Test Engineer** *(Aug 2014 – Feb 2017)*: built automation for enterprise applications and ran functional, integration and regression testing in Agile teams.
 
-**Education:** Bachelor of Science (Electrical & Electronics Engineering), Visvesvaraya Technological University
+**Education:** Bachelor of Engineering (B.E.) in Electrical and Electronics Engineering, Visvesvaraya Technological University
 
 ---
 
