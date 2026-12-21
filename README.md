@@ -125,7 +125,7 @@ I run the full path from idea to production for teams that build AI features and
 ## Tool stack
 
 ```
-Delivery        Jira · Linear · Confluence
+Delivery        Jira · Linear · Confluence · SharePoint
 ALM / QMS       Polarion · MasterControl
 Quality / CI    Git · Jenkins · CI/CD pipelines · Maestro (test automation) · AI agents for testing
 Collaboration   Slack
