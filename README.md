@@ -169,14 +169,4 @@ Collaboration   Slack
 What the tools produce, generated from their illustrative sample data: see [`/artifacts`](./artifacts/).
 - Weekly status report · Plan with critical path (Gantt) · Delivery forecast · Release go/no-go · Change-request log · Decision log and action tracker
 
----
-
-## Contact
-
-- 📧 shaurabh.0805@gmail.com
-- 🔗 [LinkedIn](https://www.linkedin.com/in/shaurabh-kumar-singh-58aaab186)
-- 🌍 Engagement: fully remote from India · full-time via an Employer of Record (e.g. Deel, Remote) or as an independent contractor
-
----
-
 *Last updated: December 2026*
